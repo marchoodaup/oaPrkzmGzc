@@ -1,0 +1,18 @@
+import random
+
+def random_number():
+    number = random.randint(1, 100)
+    return number
+
+def random_word():
+    words = ['apple', 'banana', 'cherry', 'dog', 'elephant']
+    word = random.choice(words)
+    return word
+
+def random_list():
+    lst = [random.randint(1, 100) for _ in range(5)]
+    return lst
+
+print(random_number())
+print(random_word())
+print(random_list())
